@@ -1,0 +1,399 @@
+#root {
+  min-height: 100vh;
+  background: #f2f2f7;
+  color: #000;
+  font-family:
+    'Inter',
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    sans-serif;
+}
+
+.wallet-page {
+  max-width: 430px;
+  margin: 0 auto;
+  padding: 16px 16px 32px;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+.wallet-header {
+  margin-bottom: 16px;
+}
+
+.wallet-title {
+  font-size: 1.35rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  margin: 0;
+  color: #000;
+}
+
+.card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 16px;
+  margin-bottom: 12px;
+  border: 1px solid rgba(60, 60, 67, 0.12);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+
+.wallet-tiles {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: auto auto;
+  gap: 10px;
+  margin-bottom: 12px;
+  align-items: stretch;
+}
+
+.wallet-tiles .card {
+  margin-bottom: 0;
+}
+
+.card-balance {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.card-points {
+  grid-column: 1;
+  grid-row: 2;
+}
+
+.card-status {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  position: relative;
+  min-height: 0;
+}
+
+.card-balance .card-label {
+  font-size: 0.75rem;
+  color: #8e8e93;
+  margin: 0 0 6px;
+  text-transform: none;
+  letter-spacing: 0;
+  font-weight: 500;
+}
+
+.card-amount {
+  font-size: 1.75rem;
+  font-weight: 700;
+  margin: 0 0 10px;
+  color: #000;
+}
+
+.card-meta {
+  font-size: 0.85rem;
+  color: #8e8e93;
+  margin: 4px 0 0;
+}
+
+.card-status .status-title {
+  margin: 0 0 6px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #000;
+}
+
+.card-status .status-desc {
+  margin: 0;
+  padding-right: 8px;
+  max-width: 100%;
+  font-size: 0.82rem;
+  line-height: 1.35;
+  color: #8e8e93;
+}
+
+.card-status .status-check {
+  position: absolute;
+  right: 14px;
+  bottom: 14px;
+  width: 44px;
+  height: 44px;
+  border-radius: 999px;
+  background: #e5e5ea;
+  color: #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+.points-label {
+  font-size: 0.75rem;
+  color: #8e8e93;
+  margin: 0 0 4px;
+  text-transform: none;
+  letter-spacing: 0;
+  font-weight: 500;
+}
+
+.points-value {
+  font-size: 0.85rem;
+  font-weight: 500;
+  margin: 0;
+  color: #8e8e93;
+}
+
+.transactions-section {
+  margin-top: 8px;
+}
+
+.section-title {
+  font-size: 1rem;
+  font-weight: 700;
+  margin: 0 0 8px;
+  padding-left: 4px;
+  color: #000;
+}
+
+.transaction-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid rgba(60, 60, 67, 0.12);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+
+/* Inset hairline: starts after icon column (padding + icon + gap), ends before card edge */
+.transaction-list > li:not(:last-child) .transaction-row {
+  position: relative;
+}
+
+.transaction-list > li:not(:last-child) .transaction-row::after {
+  content: '';
+  position: absolute;
+  left: 14px;
+  right: 14px;
+  bottom: 0;
+  height: 0.5px;
+  background: rgba(60, 60, 67, 0.29);
+}
+
+.transaction-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  background: transparent;
+  border-radius: 0;
+  border: none;
+  text-decoration: none;
+  color: inherit;
+  transition: background 0.12s ease;
+}
+
+.transaction-row:hover {
+  background: rgba(0, 0, 0, 0.03);
+}
+
+.transaction-row:focus-visible {
+  outline: 2px solid #007aff;
+  outline-offset: -2px;
+}
+
+.transaction-icon-wrap {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.transaction-icon {
+  width: 20px;
+  height: 20px;
+  color: #fff;
+}
+
+.transaction-body {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.transaction-name {
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: #000;
+}
+
+.transaction-desc,
+.transaction-meta {
+  font-size: 0.78rem;
+  color: #8e8e93;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.transaction-right {
+  flex-shrink: 0;
+}
+
+.transaction-amount-stack {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+  min-width: 4.5rem;
+}
+
+.transaction-amount-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.transaction-amount {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #000;
+}
+
+.cashback-pill {
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: #3c3c43;
+  background: #e5e5ea;
+  border-radius: 999px;
+  padding: 2px 7px;
+  line-height: 1.2;
+}
+
+.chevron {
+  width: 12px;
+  height: 12px;
+  color: #c7c7cc;
+  flex-shrink: 0;
+}
+
+.detail-page {
+  padding-top: 8px;
+}
+
+.detail-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.back-link {
+  color: #007aff;
+  font-size: 1.1rem;
+  padding: 8px;
+  margin: -8px;
+  border-radius: 10px;
+  display: inline-flex;
+}
+
+.back-link:hover {
+  background: rgba(0, 0, 0, 0.05);
+}
+
+.detail-heading {
+  font-size: 1.05rem;
+  font-weight: 600;
+  margin: 0;
+  color: #000;
+}
+
+.detail-hero {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.detail-amount {
+  font-size: 2rem;
+  font-weight: 700;
+  margin: 0 0 8px;
+  letter-spacing: -0.02em;
+  color: #000;
+}
+
+.detail-merchant {
+  margin: 0 0 6px;
+  font-size: 1rem;
+  font-weight: 400;
+  color: #8e8e93;
+}
+
+.detail-datetime {
+  margin: 0;
+  font-size: 0.85rem;
+  color: #8e8e93;
+}
+
+.detail-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 0;
+  border: 1px solid rgba(60, 60, 67, 0.12);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+  margin-bottom: 0;
+  overflow: hidden;
+}
+
+.detail-card-top {
+  padding: 16px 18px 12px;
+}
+
+.detail-status-line {
+  margin: 0 0 6px;
+  font-size: 0.95rem;
+  color: #000;
+}
+
+.detail-status-line strong {
+  font-weight: 700;
+}
+
+.detail-payment-method {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #8e8e93;
+}
+
+.detail-card-divider {
+  height: 0.5px;
+  background: rgba(60, 60, 67, 0.29);
+  margin: 0;
+}
+
+.detail-card-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 18px 16px;
+  font-size: 1rem;
+}
+
+.detail-card-total .total-label {
+  font-weight: 700;
+  color: #000;
+}
+
+.detail-card-total .total-value {
+  font-weight: 700;
+  font-size: 1rem;
+  color: #000;
+}
