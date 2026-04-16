@@ -1,0 +1,111 @@
+[
+  {
+    "id": "t1",
+    "type": "Credit",
+    "amount": 89.5,
+    "merchantName": "IKEA",
+    "description": "Home accessories",
+    "dateISO": "2026-04-16T11:20:00",
+    "pending": false,
+    "status": "Approved",
+    "cashbackPercent": 3
+  },
+  {
+    "id": "t2",
+    "type": "Payment",
+    "amount": 200,
+    "merchantName": "Bank Transfer",
+    "description": "Account top-up",
+    "dateISO": "2026-04-15T09:00:00",
+    "status": "Approved",
+    "cashbackPercent": 1
+  },
+  {
+    "id": "t3",
+    "type": "Credit",
+    "amount": 12.99,
+    "merchantName": "Apple",
+    "description": "iCloud subscription",
+    "dateISO": "2026-04-14T08:15:00",
+    "pending": true,
+    "status": "Pending",
+    "cashbackPercent": 3
+  },
+  {
+    "id": "t4",
+    "type": "Credit",
+    "amount": 45,
+    "merchantName": "Target",
+    "description": "Groceries",
+    "dateISO": "2026-04-13T18:40:00",
+    "authorizedUserName": "Alex Johnson",
+    "status": "Approved",
+    "cashbackPercent": 2
+  },
+  {
+    "id": "t5",
+    "type": "Credit",
+    "amount": 32.1,
+    "merchantName": "Shell",
+    "description": "Fuel",
+    "dateISO": "2026-04-10T07:05:00",
+    "status": "Approved"
+  },
+  {
+    "id": "t6",
+    "type": "Credit",
+    "amount": 8.5,
+    "merchantName": "Starbucks",
+    "description": "Coffee",
+    "dateISO": "2026-04-08T10:22:00",
+    "pending": true,
+    "authorizedUserName": "Sam Lee",
+    "status": "Pending"
+  },
+  {
+    "id": "t7",
+    "type": "Payment",
+    "amount": 50,
+    "merchantName": "Cash deposit",
+    "description": "ATM",
+    "dateISO": "2026-04-05T12:00:00",
+    "status": "Approved"
+  },
+  {
+    "id": "t8",
+    "type": "Credit",
+    "amount": 120,
+    "merchantName": "Best Buy",
+    "description": "Electronics",
+    "dateISO": "2026-03-20T16:30:00",
+    "status": "Approved"
+  },
+  {
+    "id": "t9",
+    "type": "Credit",
+    "amount": 24.75,
+    "merchantName": "Uber",
+    "description": "Ride",
+    "dateISO": "2026-03-01T20:10:00",
+    "status": "Approved"
+  },
+  {
+    "id": "t10",
+    "type": "Credit",
+    "amount": 199,
+    "merchantName": "Nike",
+    "description": "Shoes",
+    "dateISO": "2026-01-12T14:00:00",
+    "authorizedUserName": "Jordan Smith",
+    "status": "Approved"
+  },
+  {
+    "id": "t11",
+    "type": "Credit",
+    "amount": 15,
+    "merchantName": "Pharmacy",
+    "description": "Vitamins",
+    "dateISO": "2026-01-10T09:00:00",
+    "status": "Approved"
+  }
+]
